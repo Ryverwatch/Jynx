@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Reloads content on demand so users can refresh the latest information and resume where they left off.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

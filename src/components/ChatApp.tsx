@@ -2804,6 +2804,7 @@ export default function ChatApp({ profile, initialMode = 'chat' }: { profile: Pr
         <UserProfileCard
           profile={selectedProfile}
           currentUserId={currentProfile.userId}
+          isOnline={selectedProfile.userId === currentProfile.userId || onlineMembers.some(member => member.userId === selectedProfile.userId)}
           onClose={() => setSelectedProfile(null)}
           onMessage={profile => void openDirectMessage(profile).catch(error => setInviteNotice(error.message))}
           onOpenReal={(realId) => {
